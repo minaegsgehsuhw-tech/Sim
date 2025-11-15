@@ -1,0 +1,5 @@
+{
+  "name": "SMS Blast Tool",
+  "description": "A web application to send a specified number of SMS messages to a phone number, based on a provided Python script. This tool is for educational purposes to demonstrate frontend replication of a backend script.",
+  "requestFramePermissions": []
+}
